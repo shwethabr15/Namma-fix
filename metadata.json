@@ -1,0 +1,6 @@
+{
+  "name": "NammaFix – Bangalore Civic Issue Management System",
+  "description": "A MERN-stack civic grievance and municipal issue tracking platform for Bengaluru residents, department officials, and city administrators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
